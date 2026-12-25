@@ -1,0 +1,5 @@
+configuration,inference_views,mean_fold_accuracy,K1_correct_total,K2_correct_total,E1_correct_total,E2_correct_total
+three_model_32_key,4,0.9351626000000001,116/119,190/208,151/176,179/180
+single_16_key,1,0.9665646999999999,119/119,205/208,155/176,180/180
+three_model_16_key,8,0.9694372,119/119,205/208,158/176,179/180
+single_16_key,8,0.970826,119/119,205/208,158/176,180/180

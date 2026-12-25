@@ -1,0 +1,10 @@
+data/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.pt
+*.pth
+budget-*/
+pilot-*/
+prediction.csv
